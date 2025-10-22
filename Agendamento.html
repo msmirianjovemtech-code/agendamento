@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <link rel="stylesheet" href="Agendamento.css">
+    <title>Agendamento</title>
+</head>
+     <body>
+    
+        <main>
+             <div class="Agendamento">
+    
+    <form action="" id="formcadastro">
+         <H1>Agendamentos</H1>
+        <label for="Nome">Nome</label>
+        <input type="text" name="Nome" id="nome"required>
+        <label for="email">E-mail</label>
+        <input type="email" id="email" required>
+        <label for="telefone" >Telefone</label>
+        <input type="telefone" id="telefone">
+         <label for="idade">Idade</label>
+        <input type="idade" name="Idade" id="idade" required>
+        <label for="horario">Horário</label>
+        <input type="time" id="horario" required>
+        <label for="data">Data</label>
+        <input type="date" id="data" required>
+        <label for="Especialidades?">Especialidades</label>
+        <select name="" id="especialidade" required>
+            <option value="Clinico Geral">Clinico Geral</option>
+            <option value="Pediatria">Pediatria</option>
+            <option value="Dermatologia">Dermatologia</option>
+            <option value="Odontologia">Odontologia</option>
+            <option value="Cardiologia">Cardiologia</option>
+        <button type="submit" id="btncadastro"onclick="salvarcadastro(event)">Cadastrar</button>
+
+
+        </select>
+        <label for="Conveniado?">Conveniado?</label>
+        <input type="radio" name="convenio" id="option" value="sim" required>Sim
+        <input type="radio" name="convenio" id="option" value="não"required>Não
+        <label for="Serviços">Serviços</label>
+        <input type="checkbox"name="servicos"id="retorno" value="Retorno">Retorno
+        <input type="checkbox"name="servicos"id="exames" value="Exames">Exames
+        <input type="checkbox"name="servicos"id="teleconsulta" value="Teleconsulta">Teleconsulta
+        <input type="checkbox"name="servicos"id="receitas" value="Receitas">Receitas
+        <input type="checkbox"name="servicos"id="medico" value="Medico">Médico
+
+        <label for="Medico Responsavel">Médico Responsável</label>
+
+        <select name="" id="medico" required> 
+            <option selected disabled value="" >Informe o seu Médico</option>
+            <option value="Dr. Silva">Dr.Silva</option>
+            <option value="Dr.Wallace">Dr.Wallace</option>
+            <option value="Dra.Carla">Dra.Carla</option>
+            <option value="Dra.Cida">Dra.Cida</option>
+            <option value="Dr.Jeferson">Dr.Jeferson</option>
+        
+
+        </select>
+
+        <label for="Sintomas Relatados">Sintomas Relatados</label>
+        <textarea name="Sintomas" id="sintomas" placeholder="Descreva seus sintomas"></textarea>
+<button type="submit" id="btncadastro" onclick="salvarcadastro(event)">Salvar Agendamento </button>
+
+    
+    </form>
+
+</div>
+</main>
+<script src="main.js"></script>
+
+</body>
+</html>
